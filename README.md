@@ -60,3 +60,8 @@ Awesome Pkl
 
 [cfn-pkl-extras](https://github.com/jamesward/cfn-pkl-extras)
 > Convenient abstractions over the cloudformation-pkl library
+
+### 🚀 Built with Pkl
+
+[Deder](https://github.com/sake92/deder)
+> JVM build tool for Scala and Java, with builds and plugins configured in Pkl
